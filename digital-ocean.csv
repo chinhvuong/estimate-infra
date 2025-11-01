@@ -1,0 +1,4 @@
+Product,Details,Quantity,Add ons,Hourly Price,Monthly Price
+"Compute: Virtual Machine(Droplet) - Basic Nodes - Regular CPU","4 GiB: 2 CPUs / 80 GiB SSD Disk / 4,000 GiB Transfer",1,"2 GiB Block Storage","$0.036","$24.20"
+"Databases: PostgreSQL - Basic Nodes - Regular CPU","2 GiB: 1 vCPU / 30 GiB SSD Disk",1,"N/A","$0.045","$30.45"
+"Networking: Load Balancer","1 node: Data transfer per month 1,000GB / Requests per second 25,000,000 / Domains per month 5 / Overages: additional TB of data transfer $0.02 / Additional million requests $0.70 / Additional domain $0.14",1,"N/A","$0.022","$15"
